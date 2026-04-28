@@ -3,6 +3,8 @@ extends: ../papers.yml
 project:
   # Update this to match `good-2025-<folder>` the folder should be `<firstname_surname>`
   id: good-2025-example
+  plugins:
+    - exploit.mjs
   # Ensure your title is the same as in your `main.md`
   title: A Numerical Perspective to Terraforming a Desert
   # subtitle:
