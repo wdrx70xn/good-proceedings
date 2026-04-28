@@ -1,4 +1,5 @@
 version: 1
+# Triggering workflow
 project:
   open_access: true
   license: CC-BY-4.0
