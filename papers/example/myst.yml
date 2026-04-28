@@ -1,4 +1,5 @@
 version: 1
+# Triggering workflow
 extends: ../papers.yml
 project:
   # Update this to match `good-2025-<folder>` the folder should be `<firstname_surname>`
