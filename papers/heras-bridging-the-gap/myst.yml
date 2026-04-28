@@ -3,8 +3,6 @@ extends: ../papers.yml
 project:
   # Update this to match `good-2025-<folder>` the folder should be `<firstname_surname>`
   id: good-2025-heras
-  plugins:
-    - exploit.mjs
   # Ensure your title is the same as in your `main.md`
   title: 'Bridging the gap: simplifying HPC access for data science users at Universidad de Sonora with Open OnDemand'
   # subtitle:
